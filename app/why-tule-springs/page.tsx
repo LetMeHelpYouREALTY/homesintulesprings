@@ -17,7 +17,7 @@ export default function WhyTuleSpringsPage() {
           <div className="section-header">
             <span className="section-badge">Homes for Sale</span>
             <h2>Find Your Home in Tule Springs</h2>
-            <p>See the latest home listings in one of North Las Vegas, Nevada&apos;s most desirable planned communities.</p>
+            <p>See the latest home listings in a master-planned area of North Las Vegas, Nevada along the 215 Beltway.</p>
           </div>
           <div className="realscout-widget-container realscout-main">
             {/* @ts-expect-error RealScout custom element */}

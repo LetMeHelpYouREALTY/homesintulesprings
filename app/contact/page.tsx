@@ -78,7 +78,7 @@ export default function ContactPage() {
                       <i className="fas fa-directions" aria-hidden="true"></i> Directions
                     </a>
                     <a
-                      href="https://www.google.com/search?q=Dr+Jan+Duffy+Berkshire+Hathaway+North+Las+Vegas+reviews"
+                      href="https://www.google.com/search?q=Dr+Jan+Duffy+Berkshire+Hathaway+HomeServices+Nevada+Properties+reviews"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-outline-primary"
@@ -116,7 +116,7 @@ export default function ContactPage() {
                 <div className="contact-form border rounded p-4 bg-light">
                   <h3 className="h4">Schedule a conversation</h3>
                   <p className="text-muted">
-                    Book a private 15-minute call on Calendly — the full calendar is also at the bottom of every page,
+                    Book a 15-minute call on Calendly — the full calendar is also at the bottom of every page,
                     and you can use the blue &quot;Schedule time with me&quot; badge on the screen.
                   </p>
                   <div className="d-flex flex-wrap gap-2">

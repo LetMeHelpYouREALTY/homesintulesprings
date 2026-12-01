@@ -8,10 +8,10 @@ export const BUSINESS = {
   phoneDisplay: '(702) 500-1942',
   phoneE164: '+17025001942',
   officeAddress: {
-    streetAddress: '2627 Nature Park Dr',
-    city: 'North Las Vegas',
+    streetAddress: '9406 W Lake Mead Blvd, Suite 100',
+    city: 'Las Vegas',
     region: 'NV',
-    postalCode: '89084',
+    postalCode: '89134',
     country: 'US',
   },
   serviceArea: 'Tule Springs, North Las Vegas',

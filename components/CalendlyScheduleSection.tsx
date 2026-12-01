@@ -9,7 +9,7 @@ export function CalendlyScheduleSection() {
       <div className="container">
         <div className="section-header text-center mb-4">
           <h2 id="calendly-site-heading" className="h3">
-            Schedule a private 15-minute conversation
+            Schedule a 15-minute conversation
           </h2>
           <p className="text-muted mb-0">
             Pick a time that works for you — no contact form required.
