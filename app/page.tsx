@@ -2,48 +2,12 @@ import Image from 'next/image';
 import { CalendlyScheduleButton } from '@/components/CalendlyScheduleButton';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { OpenHousesMapSection } from '@/components/OpenHousesMapSection';
-import { BUSINESS, SITE_URL } from '@/lib/site-contact';
+import { HOME_AREA_FAQ, homeAreaFaqJsonLdHtml } from '@/lib/home-area-faq';
+import { BUSINESS } from '@/lib/site-contact';
 import { REALSCOUT_LISTING_PROPS } from '@/lib/realscout';
 import { routeMetadata } from '@/lib/page-seo';
 
 export const metadata = routeMetadata('');
-
-const HOME_AREA_FAQ = [
-  {
-    question: 'What is Tule Springs Fossil Beds National Monument?',
-    answer:
-      'Tule Springs Fossil Beds National Monument protects about 22,650 acres and was established on December 19, 2014. The monument has no street address. The South Unit is accessed at Aliante Parkway and Moonlight Falls Avenue in North Las Vegas.',
-  },
-  {
-    question: 'Where is Floyd Lamb Park at Tule Springs?',
-    answer:
-      'Floyd Lamb Park at Tule Springs is a 680-acre City of Las Vegas park at 9200 Tule Springs Road, Las Vegas, NV 89131. It is not in the City of North Las Vegas and is not part of The Villages at Tule Springs master plan.',
-  },
-  {
-    question: 'Where is The Villages at Tule Springs?',
-    answer:
-      'The Villages at Tule Springs is a master plan in the City of North Las Vegas along the 215 Beltway. Home listings for this area are often filed in ZIP codes 89084 and 89086.',
-  },
-  {
-    question: 'How can I search homes for sale in the Tule Springs area?',
-    answer:
-      'Use the home search on this site to browse current listings, or call Dr. Jan Duffy at (702) 500-1942 for guidance on homes in Tule Springs and North Las Vegas. She can help you schedule showings and walk through offers and closing steps.',
-  },
-] as const;
-
-const homeAreaFaqJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  '@id': `${SITE_URL}/#home-area-faq`,
-  mainEntity: HOME_AREA_FAQ.map((item) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer,
-    },
-  })),
-};
 
 export default function HomePage() {
   return (
@@ -115,7 +79,7 @@ export default function HomePage() {
           />
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(homeAreaFaqJsonLd).replace(/</g, '\\u003c') }}
+            dangerouslySetInnerHTML={{ __html: homeAreaFaqJsonLdHtml() }}
           />
         </div>
       </section>
