@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { CalendlyScheduleButton } from '@/components/CalendlyScheduleButton';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { OpenHousesMapSection } from '@/components/OpenHousesMapSection';
+import { TuleSpringsGlance } from '@/components/TuleSpringsGlance';
 import { HOME_AREA_FAQ, homeAreaFaqJsonLdHtml } from '@/lib/home-area-faq';
 import { BUSINESS } from '@/lib/site-contact';
 import { REALSCOUT_LISTING_PROPS } from '@/lib/realscout';
@@ -17,7 +18,9 @@ export default function HomePage() {
           <div className="container">
             <div className="hero-content text-center">
               <h1>Tule Springs Real Estate in North Las Vegas, Nevada</h1>
-              <p className="hero-subtitle">Search local homes, get valuations, and connect with Dr. Jan Duffy</p>
+              <p className="hero-subtitle">
+                One-on-one consultations, live listings, and clear next steps with Dr. Jan Duffy
+              </p>
               <div className="hero-actions">
                 <a href="#buy" className="action-card">
                   <i className="fas fa-search" aria-hidden="true"></i>
@@ -41,28 +44,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="market-snapshot" aria-labelledby="tule-glance-heading">
-        <div className="container">
-          <div className="section-header">
-            <h2 id="tule-glance-heading">Tule Springs at a glance</h2>
-            <p>Area landmarks and the master plan that frames home search in North Las Vegas.</p>
-          </div>
-          <ul className="text-start" style={{ maxWidth: '720px', margin: '0 auto' }}>
-            <li>
-              <strong>Tule Springs Fossil Beds National Monument:</strong> about 22,650 acres, established December 19,
-              2014; no street address; South Unit access at Aliante Parkway and Moonlight Falls Avenue, North Las Vegas.
-            </li>
-            <li>
-              <strong>Floyd Lamb Park at Tule Springs:</strong> 680 acres at 9200 Tule Springs Road, Las Vegas, NV 89131 — a
-              City of Las Vegas park, not North Las Vegas, and not part of The Villages at Tule Springs.
-            </li>
-            <li>
-              <strong>The Villages at Tule Springs:</strong> a master plan in the City of North Las Vegas along the 215
-              Beltway; home listings for the area are often filed in ZIP codes 89084 and 89086.
-            </li>
-          </ul>
-        </div>
-      </section>
+      <TuleSpringsGlance />
 
       <section className="faq-section" aria-labelledby="home-area-faq-heading">
         <div className="container">

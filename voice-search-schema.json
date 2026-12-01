@@ -18,16 +18,16 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2627 Nature Park Dr",
-        "addressLocality": "North Las Vegas",
+        "streetAddress": "9406 W Lake Mead Blvd, Suite 100",
+        "addressLocality": "Las Vegas",
         "addressRegion": "NV",
-        "postalCode": "89084",
+        "postalCode": "89134",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 36.3031,
-        "longitude": -115.2794
+        "latitude": 36.20735,
+        "longitude": -115.3009
       },
       "openingHoursSpecification": [
         {
@@ -132,7 +132,7 @@
           "name": "How can I contact Dr. Jan Duffy about buying or selling a home in Tule Springs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can reach Dr. Jan Duffy by phone at (123) 456-7890, by email at DrDuffy@bhhsnv.com, or by visiting her office located at 2627 Nature Park Dr, North Las Vegas, NV 89084. Office hours are Monday through Friday from 9 AM to 5 PM, and Saturday from 10 AM to 3 PM."
+            "text": "You can reach Dr. Jan Duffy by phone at (123) 456-7890, by email at DrDuffy@bhhsnv.com, or by visiting her office located at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Office hours are Monday through Friday from 9 AM to 5 PM, and Saturday from 10 AM to 3 PM."
           }
         }
       ]

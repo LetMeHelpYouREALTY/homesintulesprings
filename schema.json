@@ -18,16 +18,16 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2627 Nature Park Dr",
-        "addressLocality": "North Las Vegas",
+        "streetAddress": "9406 W Lake Mead Blvd, Suite 100",
+        "addressLocality": "Las Vegas",
         "addressRegion": "NV",
-        "postalCode": "89084",
+        "postalCode": "89134",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 36.3031,
-        "longitude": -115.2794
+        "latitude": 36.20735,
+        "longitude": -115.3009
       },
       "openingHoursSpecification": [
         {
@@ -74,7 +74,7 @@
       "@type": "WebSite",
       "@id": "https://www.homesintulesprings.com/#website",
       "url": "https://www.homesintulesprings.com",
-      "name": "Homes in Tule Springs | Dr. Jan Duffy, REALTOR®",
+      "name": "Homes in Tule Springs | Dr. Jan Duffy, REALTOR\u00ae",
       "description": "Find your dream home in Tule Springs, North Las Vegas with Dr. Jan Duffy of Berkshire Hathaway HomeServices Nevada Properties.",
       "publisher": {
         "@id": "https://www.homesintulesprings.com/#realestateagent"
@@ -109,8 +109,8 @@
       "description": "Tule Springs is a premier master-planned community in North Las Vegas featuring multiple villages, 30+ acres of parks, walking trails, and nearby public schools.",
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 36.3031,
-        "longitude": -115.2794
+        "latitude": 36.20735,
+        "longitude": -115.3009
       },
       "containedInPlace": {
         "@type": "City",
@@ -218,7 +218,7 @@
           "name": "What are your fees?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Buyer representation is typically free—we're paid by the seller at closing. For sellers, we offer competitive commission rates with full-service marketing."
+            "text": "Buyer representation is typically free\u2014we're paid by the seller at closing. For sellers, we offer competitive commission rates with full-service marketing."
           }
         }
       ]
@@ -255,16 +255,16 @@
       "url": "https://www.homesintulesprings.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2627 Nature Park Dr",
-        "addressLocality": "North Las Vegas",
+        "streetAddress": "9406 W Lake Mead Blvd, Suite 100",
+        "addressLocality": "Las Vegas",
         "addressRegion": "NV",
-        "postalCode": "89084",
+        "postalCode": "89134",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 36.3031,
-        "longitude": -115.2794
+        "latitude": 36.20735,
+        "longitude": -115.3009
       },
       "openingHoursSpecification": [
         {

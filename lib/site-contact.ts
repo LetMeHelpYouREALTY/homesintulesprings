@@ -21,6 +21,34 @@ export const BUSINESS = {
 /** Matches visible office hours on key pages + GBP-style presentation. */
 export const OPENING_HOURS_SCHEMA = ['Mo-Fr 09:00-17:00', 'Sa 10:00-15:00'] as const;
 
+/** Human-readable hours (keep in sync with OPENING_HOURS_SCHEMA). */
+export const OPENING_HOURS_DISPLAY = {
+  weekdaysLabel: 'Monday - Friday',
+  weekdaysHours: '9:00 AM - 5:00 PM',
+  saturdayLabel: 'Saturday',
+  saturdayHours: '10:00 AM - 3:00 PM',
+  sundayLabel: 'Sunday',
+  sundayHours: 'By Appointment',
+} as const;
+
+export function formatOfficeAddressOneLine(): string {
+  const a = BUSINESS.officeAddress;
+  return `${a.streetAddress}, ${a.city}, ${a.region} ${a.postalCode}`;
+}
+
+/** Directions / embed query for the BHHS office (no third-party park phones). */
+export function getOfficeMapsQuery(): string {
+  return formatOfficeAddressOneLine();
+}
+
+export function getOfficeMapsEmbedUrl(): string {
+  return `https://www.google.com/maps?q=${encodeURIComponent(getOfficeMapsQuery())}&output=embed`;
+}
+
+export function getOfficeMapsDirectionsUrl(): string {
+  return `https://www.google.com/maps/dir//${encodeURIComponent(getOfficeMapsQuery())}`;
+}
+
 /** Primary agent headshot for JSON-LD and metadata (filename contains spaces). */
 export function getAgentHeadshotUrl(): string {
   return `${SITE_URL}/images/agents/${encodeURIComponent('zillowDr Jan new.jpg')}`;

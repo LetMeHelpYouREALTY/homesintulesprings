@@ -38,7 +38,7 @@ This checklist helps you get **www.homesintulesprings.com** ready for Google Sea
 1. Claim or create your profile at [business.google.com](https://business.google.com).
 2. Use **exactly**:
    - **Name:** Dr. Jan Duffy (or your business name as it appears on the site)
-   - **Address:** 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134 (matches site NAP; do **not** use 2627 Nature Park Dr — that is Aliante Nature Discovery Park)
+   - **Address:** 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134 (matches site NAP; do **not** use 2627 Nature Park Dr — that is a public park, not the brokerage office)
    - **Phone:** (702) 500-1942
    - **Website:** https://www.homesintulesprings.com
 3. Set **opening hours** to match the site (e.g. Mon–Fri 9–5, Sat 10–3).

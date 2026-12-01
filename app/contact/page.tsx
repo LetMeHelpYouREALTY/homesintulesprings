@@ -3,7 +3,13 @@ import { CalendlyScheduleButton } from '@/components/CalendlyScheduleButton';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { BreadcrumbJsonLd } from '@/components/seo/BreadcrumbJsonLd';
 import { routeMetadata } from '@/lib/page-seo';
-import { BUSINESS, SOCIAL_URLS } from '@/lib/site-contact';
+import {
+  BUSINESS,
+  OPENING_HOURS_DISPLAY,
+  SOCIAL_URLS,
+  getOfficeMapsDirectionsUrl,
+  getOfficeMapsEmbedUrl,
+} from '@/lib/site-contact';
 import { REALSCOUT_LISTING_PROPS } from '@/lib/realscout';
 
 export const metadata = routeMetadata('/contact');
@@ -74,7 +80,7 @@ export default function ContactPage() {
                       <i className="fas fa-calendar-alt" aria-hidden="true"></i> Book consultation
                     </CalendlyScheduleButton>
                     <a
-                      href={`https://www.google.com/maps/dir//${encodeURIComponent(`${BUSINESS.officeAddress.streetAddress}, ${BUSINESS.officeAddress.city}, ${BUSINESS.officeAddress.region} ${BUSINESS.officeAddress.postalCode}`)}`}
+                      href={getOfficeMapsDirectionsUrl()}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-outline-primary"
@@ -93,12 +99,24 @@ export default function ContactPage() {
                   <div className="office-hours">
                     <h4>Office Hours</h4>
                     <p>
-                      <strong>Monday - Friday:</strong> 9:00 AM - 5:00 PM
+                      <strong>{OPENING_HOURS_DISPLAY.weekdaysLabel}:</strong> {OPENING_HOURS_DISPLAY.weekdaysHours}
                       <br />
-                      <strong>Saturday:</strong> 10:00 AM - 3:00 PM
+                      <strong>{OPENING_HOURS_DISPLAY.saturdayLabel}:</strong> {OPENING_HOURS_DISPLAY.saturdayHours}
                       <br />
-                      <strong>Sunday:</strong> By Appointment
+                      <strong>{OPENING_HOURS_DISPLAY.sundayLabel}:</strong> {OPENING_HOURS_DISPLAY.sundayHours}
                     </p>
+                  </div>
+                  <div className="map-embed mt-4" aria-label="Office location map">
+                    <iframe
+                      src={getOfficeMapsEmbedUrl()}
+                      title={`Map to ${BUSINESS.name} office at ${BUSINESS.officeAddress.streetAddress}`}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      width="100%"
+                      height="240"
+                      style={{ border: 0 }}
+                      allowFullScreen
+                    />
                   </div>
                   <div className="social-links" style={{ marginTop: '30px' }}>
                     <a href={SOCIAL_URLS.facebook} aria-label="Facebook">

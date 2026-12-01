@@ -57,7 +57,7 @@ function enhanceLocalBusinessSchema() {
         "priceRange": "$$-$$$",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "2627 Nature Park Dr",
+            "streetAddress": "9406 W Lake Mead Blvd, Suite 100",
             "addressLocality": "North Las Vegas",
             "addressRegion": "NV",
             "postalCode": "89084",
