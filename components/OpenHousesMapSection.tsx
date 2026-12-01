@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { CalendlyScheduleButton } from '@/components/CalendlyScheduleButton';
 import { BUSINESS } from '@/lib/site-contact';
 
 const OPEN_HOUSES_MAP_URL =
@@ -36,7 +37,14 @@ export function OpenHousesMapSection() {
           Looking for specific price ranges or villages? Start with{' '}
           <Link href="/listings">homes for sale in Tule Springs</Link>, review{' '}
           <Link href="/tule-springs-neighborhoods">Tule Springs neighborhoods</Link>, or{' '}
-          <Link href="/contact">contact Dr. Jan Duffy</Link> for a same-day showing plan.
+          <CalendlyScheduleButton
+            className="link-primary link-underline"
+            event="showing"
+            placement="open-houses-map"
+          >
+            book a showing with Dr. Jan Duffy
+          </CalendlyScheduleButton>
+          .
         </p>
       </div>
     </section>

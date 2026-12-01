@@ -35,7 +35,7 @@ const SEO_BY_PATH: Record<
   '/contact': {
     title: 'Contact Dr. Jan Duffy | Tule Springs Real Estate',
     description:
-      'Contact Dr. Jan Duffy for Tule Springs and North Las Vegas, Nevada real estate. Call, email, or schedule a 15-minute Calendly conversation.',
+      'Contact Dr. Jan Duffy for Tule Springs and North Las Vegas, Nevada real estate. Call, email, or book a Calendly buyer or listing consultation.',
   },
   '/tule-springs': {
     title: 'Tule Springs | North Las Vegas Real Estate & Community',

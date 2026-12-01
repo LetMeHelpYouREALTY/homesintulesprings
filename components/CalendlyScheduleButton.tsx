@@ -1,46 +1,36 @@
-'use client';
-
 import type { ReactNode } from 'react';
-import { CALENDLY_EVENT_URL } from '@/lib/calendly';
-import { ensureCalendlyAssets } from '@/lib/calendly-loader';
+import { calendlyEventUrl, type CalendlyEvent, DEFAULT_CALENDLY_EVENT } from '@/lib/calendly';
 
 type CalendlyScheduleButtonProps = {
   className?: string;
   children?: ReactNode;
+  /** Which allowed Calendly event to open */
+  event?: CalendlyEvent;
+  /** utm_content value for placement tracking */
+  placement?: string;
 };
 
 /**
- * Opens Calendly popup (same event as inline/badge). Requires widget.js in layout.
+ * Plain Calendly link (opens in a new tab). Preferred over popup widgets for
+ * reliability, CSP compatibility, and conversion tracking.
  */
 export function CalendlyScheduleButton({
   className,
-  children = 'Schedule time with me',
+  children = 'Book a consultation',
+  event = DEFAULT_CALENDLY_EVENT,
+  placement = 'cta-button',
 }: CalendlyScheduleButtonProps) {
+  const href = calendlyEventUrl(event, placement, { hideGdprBanner: true });
+
   return (
     <a
-      href="#schedule"
+      href={href}
       className={className}
-      onClick={async (e) => {
-        e.preventDefault();
-        if (typeof window === 'undefined') return;
-
-        if (!window.Calendly?.initPopupWidget) {
-          try {
-            await ensureCalendlyAssets();
-          } catch {
-            window.location.href = `${CALENDLY_EVENT_URL}`;
-            return;
-          }
-        }
-
-        if (window.Calendly?.initPopupWidget) {
-          window.Calendly.initPopupWidget({ url: CALENDLY_EVENT_URL });
-        } else {
-          window.location.href = `${CALENDLY_EVENT_URL}`;
-        }
-      }}
+      target="_blank"
+      rel="noopener noreferrer"
     >
       {children}
+      <span className="visually-hidden"> (opens Calendly in a new tab)</span>
     </a>
   );
 }

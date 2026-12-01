@@ -45,7 +45,13 @@ export default function SellersPage() {
             <p>Get your free home valuation and expert marketing plan.</p>
             <div className="cta-buttons">
               <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary btn-lg"><i className="fas fa-phone"></i> Call {BUSINESS.phoneDisplay}</a>
-              <CalendlyScheduleButton className="btn btn-outline-light btn-lg">Schedule time with me</CalendlyScheduleButton>
+              <CalendlyScheduleButton
+                className="btn btn-outline-light btn-lg"
+                event="listing-consultation"
+                placement="sellers-cta"
+              >
+                Book a listing consultation
+              </CalendlyScheduleButton>
             </div>
           </div>
         </div>

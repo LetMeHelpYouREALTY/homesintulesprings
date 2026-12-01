@@ -240,6 +240,13 @@ export default function HomePage() {
               </div>
               <div className="agent-actions">
                 <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary"><i className="fas fa-phone"></i> {BUSINESS.phoneDisplay}</a>
+                <CalendlyScheduleButton
+                  className="btn btn-outline-primary"
+                  event="buyer-consultation-30-min"
+                  placement="home-agent-brief"
+                >
+                  Book a consultation
+                </CalendlyScheduleButton>
                 <a href={`mailto:${BUSINESS.email}`} className="btn btn-outline-primary"><i className="fas fa-envelope"></i> Email Me</a>
               </div>
             </div>
@@ -254,7 +261,13 @@ export default function HomePage() {
             <p>Whether buying or selling, I&apos;m here to help you every step of the way.</p>
             <div className="cta-buttons">
               <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary btn-lg"><i className="fas fa-phone"></i> Call {BUSINESS.phoneDisplay}</a>
-              <CalendlyScheduleButton className="btn btn-outline-light btn-lg"><i className="fas fa-calendar-alt"></i> Schedule time with me</CalendlyScheduleButton>
+              <CalendlyScheduleButton
+                className="btn btn-outline-light btn-lg"
+                event="buyer-consultation-30-min"
+                placement="home-cta"
+              >
+                <i className="fas fa-calendar-alt" aria-hidden="true"></i> Book a consultation
+              </CalendlyScheduleButton>
             </div>
           </div>
         </div>

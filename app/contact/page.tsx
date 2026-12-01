@@ -66,8 +66,12 @@ export default function ContactPage() {
                     <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary">
                       <i className="fas fa-phone" aria-hidden="true"></i> Call
                     </a>
-                    <CalendlyScheduleButton className="btn btn-primary">
-                      <i className="fas fa-calendar-alt" aria-hidden="true"></i> Schedule (popup)
+                    <CalendlyScheduleButton
+                      className="btn btn-primary"
+                      event="buyer-consultation-30-min"
+                      placement="contact-actions"
+                    >
+                      <i className="fas fa-calendar-alt" aria-hidden="true"></i> Book consultation
                     </CalendlyScheduleButton>
                     <a
                       href={`https://www.google.com/maps/dir//${encodeURIComponent(`${BUSINESS.officeAddress.streetAddress}, ${BUSINESS.officeAddress.city}, ${BUSINESS.officeAddress.region} ${BUSINESS.officeAddress.postalCode}`)}`}
@@ -116,11 +120,23 @@ export default function ContactPage() {
                 <div className="contact-form border rounded p-4 bg-light">
                   <h3 className="h4">Schedule a conversation</h3>
                   <p className="text-muted">
-                    Book a 15-minute call on Calendly — the full calendar is also at the bottom of every page,
-                    and you can use the blue &quot;Schedule time with me&quot; badge on the screen.
+                    Book a 30-minute buyer consultation on Calendly — sellers can request a listing consultation, and the calendar also appears at the bottom of every page.
                   </p>
                   <div className="d-flex flex-wrap gap-2">
-                    <CalendlyScheduleButton className="btn btn-primary btn-lg">Schedule time with me</CalendlyScheduleButton>
+                    <CalendlyScheduleButton
+                      className="btn btn-primary btn-lg"
+                      event="buyer-consultation-30-min"
+                      placement="contact-primary"
+                    >
+                      Book a buyer consultation
+                    </CalendlyScheduleButton>
+                    <CalendlyScheduleButton
+                      className="btn btn-outline-primary btn-lg"
+                      event="listing-consultation"
+                      placement="contact-seller"
+                    >
+                      Book a listing consultation
+                    </CalendlyScheduleButton>
                     <a href="#schedule" className="btn btn-outline-primary btn-lg">
                       Jump to calendar
                     </a>
@@ -155,7 +171,14 @@ export default function ContactPage() {
                   <p>
                     Call {BUSINESS.phoneDisplay}, email {BUSINESS.email}, visit the office at {BUSINESS.officeAddress.streetAddress},{' '}
                     {BUSINESS.officeAddress.city}, {BUSINESS.officeAddress.region} {BUSINESS.officeAddress.postalCode}, or{' '}
-                    <CalendlyScheduleButton className="text-decoration-underline">schedule a 15-minute Calendly call</CalendlyScheduleButton>.
+                    <CalendlyScheduleButton
+                      className="text-decoration-underline"
+                      event="buyer-consultation-30-min"
+                      placement="contact-faq"
+                    >
+                      schedule a Calendly consultation
+                    </CalendlyScheduleButton>
+                    .
                   </p>
                 ),
               },
@@ -181,7 +204,13 @@ export default function ContactPage() {
               <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary btn-lg">
                 <i className="fas fa-phone" aria-hidden="true"></i> Call {BUSINESS.phoneDisplay}
               </a>
-              <CalendlyScheduleButton className="btn btn-outline-light btn-lg">Schedule with Calendly</CalendlyScheduleButton>
+              <CalendlyScheduleButton
+                className="btn btn-outline-light btn-lg"
+                event="buyer-consultation-30-min"
+                placement="contact-cta"
+              >
+                Book with Calendly
+              </CalendlyScheduleButton>
               <a href={`mailto:${BUSINESS.email}`} className="btn btn-outline-light btn-lg">
                 Email Dr. Duffy
               </a>

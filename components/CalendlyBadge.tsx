@@ -14,8 +14,8 @@ export function CalendlyBadge() {
       didInit.current = true;
       window.Calendly.initBadgeWidget({
         url: CALENDLY_EVENT_URL,
-        text: 'Schedule time with me',
-        color: '#0069ff',
+        text: 'Book a consultation',
+        color: '#00205b',
         textColor: '#ffffff',
         branding: false,
       });

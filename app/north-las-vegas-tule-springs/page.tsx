@@ -32,7 +32,13 @@ export default function NorthLasVegasTuleSpringsPage() {
             <p>Dr. Jan Duffy serves Tule Springs and greater North Las Vegas with neighborhood-level guidance.</p>
             <div className="cta-buttons">
               <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary btn-lg"><i className="fas fa-phone"></i> Call {BUSINESS.phoneDisplay}</a>
-              <CalendlyScheduleButton className="btn btn-outline-light btn-lg">Schedule time with me</CalendlyScheduleButton>
+              <CalendlyScheduleButton
+                className="btn btn-outline-light btn-lg"
+                event="buyer-consultation-30-min"
+                placement="north-las-vegas-tule-springs-cta"
+              >
+                Book a consultation
+              </CalendlyScheduleButton>
             </div>
           </div>
         </div>
