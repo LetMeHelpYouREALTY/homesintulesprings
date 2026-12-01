@@ -17,52 +17,32 @@ export default function HomePage() {
         <div className="hero-slide" style={{ backgroundImage: "url('/images/tule-springs-park.jpg')" }}>
           <div className="container">
             <div className="hero-content text-center">
+              <p className="hero-brand">Dr. Jan Duffy · BHHS Nevada Properties</p>
               <h1>Tule Springs Real Estate in North Las Vegas, Nevada</h1>
               <p className="hero-subtitle">
                 One-on-one consultations, live listings, and clear next steps with Dr. Jan Duffy
               </p>
-              <div className="hero-actions">
-                <a href="#buy" className="action-card">
-                  <i className="fas fa-search" aria-hidden="true"></i>
-                  <span>Search Homes</span>
+              <div className="hero-cta-group">
+                <a href="#buy" className="btn btn-brand btn-lg hero-cta-primary">
+                  <i className="fas fa-search" aria-hidden="true"></i> Search Homes
                 </a>
-                <a href="#sell" className="action-card">
-                  <i className="fas fa-home" aria-hidden="true"></i>
-                  <span>Sell My Home</span>
-                </a>
-                <a href="#valuation" className="action-card">
-                  <i className="fas fa-calculator" aria-hidden="true"></i>
-                  <span>Home Value</span>
-                </a>
-                <a href={`tel:${BUSINESS.phoneE164}`} className="action-card">
-                  <i className="fas fa-phone" aria-hidden="true"></i>
-                  <span>Call Now</span>
-                </a>
+                <CalendlyScheduleButton
+                  className="btn btn-outline-light btn-lg hero-cta-secondary"
+                  event="buyer-consultation-30-min"
+                  placement="home-hero"
+                >
+                  <i className="fas fa-calendar-alt" aria-hidden="true"></i> Book a consultation
+                </CalendlyScheduleButton>
+              </div>
+              <div className="hero-secondary-links">
+                <a href="#sell">Sell my home</a>
+                <span aria-hidden="true">·</span>
+                <a href="#valuation">Home value</a>
+                <span aria-hidden="true">·</span>
+                <a href={`tel:${BUSINESS.phoneE164}`}>Call {BUSINESS.phoneDisplay}</a>
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      <TuleSpringsGlance />
-
-      <section className="faq-section" aria-labelledby="home-area-faq-heading">
-        <div className="container">
-          <div className="section-title">
-            <h2 id="home-area-faq-heading">Tule Springs area questions</h2>
-            <p>Quick answers about parks, the monument, and home search with Dr. Jan Duffy</p>
-          </div>
-          <FaqAccordion
-            aria-labelledby="home-area-faq-heading"
-            items={HOME_AREA_FAQ.map((item) => ({
-              question: item.question,
-              answer: <p>{item.answer}</p>,
-            }))}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: homeAreaFaqJsonLdHtml() }}
-          />
         </div>
       </section>
 
@@ -173,19 +153,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="market-snapshot" aria-labelledby="market-snapshot-heading">
-        <div className="container">
-          <div className="section-header">
-            <h2 id="market-snapshot-heading">Tule Springs Market Context</h2>
-            <p>Medians, days on market, and inventory shift with seasonality and rates—ask for a current neighborhood brief.</p>
-          </div>
-          <p className="text-center text-muted" style={{ maxWidth: '640px', margin: '0 auto' }}>
-            For pricing strategy and timing, Dr. Duffy can share recent comparable activity and listing trends for your specific
-            village and price band—without relying on static site-wide statistics that may not match your home.
-          </p>
-        </div>
-      </section>
-
       <OpenHousesMapSection />
 
       <section className="agent-brief">
@@ -236,11 +203,46 @@ export default function HomePage() {
         </div>
       </section>
 
+      <TuleSpringsGlance />
+
+      <section className="faq-section" aria-labelledby="home-area-faq-heading">
+        <div className="container">
+          <div className="section-title">
+            <h2 id="home-area-faq-heading">Tule Springs area questions</h2>
+            <p>Quick answers about parks, the monument, and home search with Dr. Jan Duffy</p>
+          </div>
+          <FaqAccordion
+            aria-labelledby="home-area-faq-heading"
+            items={HOME_AREA_FAQ.map((item) => ({
+              question: item.question,
+              answer: <p>{item.answer}</p>,
+            }))}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: homeAreaFaqJsonLdHtml() }}
+          />
+        </div>
+      </section>
+
+      <section className="market-snapshot" aria-labelledby="market-snapshot-heading">
+        <div className="container">
+          <div className="section-header">
+            <h2 id="market-snapshot-heading">Tule Springs Market Context</h2>
+            <p>Medians, days on market, and inventory shift with seasonality and rates—ask for a current neighborhood brief.</p>
+          </div>
+          <p className="text-center text-muted" style={{ maxWidth: '640px', margin: '0 auto' }}>
+            For pricing strategy and timing, Dr. Duffy can share recent comparable activity and listing trends for your specific
+            village and price band—without relying on static site-wide statistics that may not match your home.
+          </p>
+        </div>
+      </section>
+
       <section className="cta-section">
         <div className="container">
           <div className="cta-content text-center">
-            <h2>Ready to Make Your Move?</h2>
-            <p>Whether buying or selling, I&apos;m here to help you every step of the way.</p>
+            <h2>Ready for a private consultation?</h2>
+            <p>Call now or book time with Dr. Jan Duffy—buyer search, seller strategy, and next steps.</p>
             <div className="cta-buttons">
               <a href={`tel:${BUSINESS.phoneE164}`} className="btn btn-primary btn-lg"><i className="fas fa-phone"></i> Call {BUSINESS.phoneDisplay}</a>
               <CalendlyScheduleButton
@@ -255,9 +257,21 @@ export default function HomePage() {
         </div>
       </section>
 
-      <div className="floating-actions">
-        <a href={`tel:${BUSINESS.phoneE164}`} className="fab-btn fab-phone pulse-animation" aria-label={`Call Dr. Duffy at ${BUSINESS.phoneDisplay}`}>
-          <i className="fas fa-phone"></i>
+      <div className="floating-actions" aria-label="Quick contact">
+        <CalendlyScheduleButton
+          className="fab-btn fab-schedule"
+          event="buyer-consultation-30-min"
+          placement="home-fab"
+          aria-label="Book a consultation with Dr. Duffy"
+        >
+          <i className="fas fa-calendar-alt" aria-hidden="true"></i>
+        </CalendlyScheduleButton>
+        <a
+          href={`tel:${BUSINESS.phoneE164}`}
+          className="fab-btn fab-phone pulse-animation"
+          aria-label={`Call Dr. Duffy at ${BUSINESS.phoneDisplay}`}
+        >
+          <i className="fas fa-phone" aria-hidden="true"></i>
         </a>
       </div>
     </>

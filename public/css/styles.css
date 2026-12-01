@@ -174,6 +174,22 @@ body .container,
     box-shadow: 0 4px 12px rgba(0, 32, 91, 0.3);
 }
 
+/* Brand gold CTA (avoids Bootstrap .btn-secondary gray) */
+.btn-brand {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--primary);
+}
+
+.btn-brand:hover,
+.btn-brand:focus-visible {
+    background-color: var(--secondary-hover);
+    border-color: var(--secondary-hover);
+    color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(211, 176, 84, 0.35);
+}
+
 .btn-outline-primary {
     border-color: var(--primary);
     color: var(--primary);
@@ -430,6 +446,7 @@ body .container,
     flex-direction: column;
     align-items: center;
     text-align: center;
+    animation: heroRise 0.7s ease both;
 }
 
 .hero-content.text-center {
@@ -461,10 +478,69 @@ body .container,
     margin-bottom: 30px;
 }
 
-.hero-buttons {
+.hero-brand {
+    font-family: var(--font-heading, 'Noto Serif'), serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    margin-bottom: 0.75rem;
+    opacity: 0.95;
+}
+
+.hero-buttons,
+.hero-cta-group {
     display: flex;
     gap: 15px;
     flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 0.5rem;
+}
+
+.hero-cta-group .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 52px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.hero-cta-primary {
+    box-shadow: 0 8px 24px rgba(211, 176, 84, 0.35);
+}
+
+.hero-secondary-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.65rem 0.85rem;
+    margin-top: 1.35rem;
+    font-size: 0.95rem;
+    opacity: 0.92;
+}
+
+.hero-secondary-links a {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.hero-secondary-links a:hover,
+.hero-secondary-links a:focus-visible {
+    color: var(--secondary);
+}
+
+@keyframes heroRise {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* Hero Stats */
@@ -2383,12 +2459,13 @@ button.faq-question {
     border-radius: 4px;
 }
 
-/* Floating Action Buttons */
+/* Floating Action Buttons — left side so BHHS/chat widgets on the right don't cover Call/Book */
 .floating-actions {
     position: fixed;
     bottom: 30px;
-    right: 30px;
-    z-index: 999;
+    left: 30px;
+    right: auto;
+    z-index: 10050;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -2415,6 +2492,17 @@ button.faq-question {
 
 .fab-phone {
     background: var(--success);
+}
+
+.fab-schedule {
+    background: var(--secondary);
+    color: var(--primary);
+}
+
+.fab-schedule:hover,
+.fab-schedule:focus-visible {
+    background: var(--secondary-hover);
+    color: var(--primary);
 }
 
 .fab-chat {
@@ -2507,7 +2595,8 @@ img.village-image {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
-    .pulse-animation {
+    .pulse-animation,
+    .hero-content {
         animation: none;
     }
 }

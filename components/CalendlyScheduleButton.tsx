@@ -8,6 +8,8 @@ type CalendlyScheduleButtonProps = {
   event?: CalendlyEvent;
   /** utm_content value for placement tracking */
   placement?: string;
+  /** Accessible name when children are icon-only */
+  'aria-label'?: string;
 };
 
 /**
@@ -19,6 +21,7 @@ export function CalendlyScheduleButton({
   children = 'Book a consultation',
   event = DEFAULT_CALENDLY_EVENT,
   placement = 'cta-button',
+  'aria-label': ariaLabel,
 }: CalendlyScheduleButtonProps) {
   const href = calendlyEventUrl(event, placement, { hideGdprBanner: true });
 
@@ -28,6 +31,7 @@ export function CalendlyScheduleButton({
       className={className}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={ariaLabel}
     >
       {children}
       <span className="visually-hidden"> (opens Calendly in a new tab)</span>
